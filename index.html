@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d20"><title>Happy Birthday, Harshu! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="sparkle-layer" id="sparkles" aria-hidden="true"></div>\n  <div class="floating-emoji-layer" id="floatingEmojiLayer" aria-hidden="true"></div>
+  <header class="topbar"><a class="brand" href="#home">✦ <span>for Harshu</span></a><button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound">♫ <span>Sound off</span></button></header>
+  <main>
+    <div class="floating-memories" id="floatingMemories" aria-hidden="true"></div>
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="tiny-star">✧</span> A LITTLE WORLD MADE JUST FOR YOU <span class="tiny-star">✧</span></div>
+        <div class="hero-photo-wrap"><img class="hero-photo-back" src="assets/photos/solo/harshu-hero.jpg" alt="" aria-hidden="true"><img class="hero-photo-back hero-photo-back-two" src="assets/photos/solo/harshu-hero.jpg" alt="" aria-hidden="true"><div class="photo-frame"><img class="hero-photo" src="assets/photos/solo/harshu-hero.jpg" alt="Harshu smiling in a favourite memory"><span class="photo-caption">your brightest star</span></div><span class="orbit-heart">♥</span><span class="orbit-spark">✧</span></div>
+        <p class="script-line">Hope your year be amazing</p><h1>Happy Birthday <em>Harshu</em></h1><p class="hero-copy">Sending you oceans of love<br>and constellations of wishes.</p>
+        <a class="scroll-cue" href="#letter"><span>SCROLL TO OPEN YOUR SURPRISE</span><i>↓</i></a>
+      </div>
+      <div class="hero-bottom-note">WITH LOVE, ALWAYS <span>♡</span></div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading"><span class="eyebrow">A NOTE FROM THE HEART</span><h2>My Heart <em>to Yours</em></h2><p>Every word, a little piece of me</p><div class="ornament">✦ ─── ♡ ─── ✦</div></div>
+      <div class="birthday-letter-experience">
+        <div class="birthday-envelope" id="birthdayEnvelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-letter-peek">A little birthday surprise</div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front">
+            <span class="envelope-stamp">♡</span>
+            <span class="envelope-to">TO MY DEAR HARSHU</span>
+            <span class="envelope-script">A letter, just for you</span>
+            <button class="envelope-open-button" id="openBirthdayEnvelope" type="button">Open your envelope <span>♡</span></button>
+          </div>
+        </div>
+        <div class="letter-reveal-wrap" id="letterRevealWrap" hidden>
+          <div class="letter-folded-note" id="letterFoldedNote">
+            <div class="folded-note-top"><span>✦ A LETTER FOR HARSHU ✦</span><span id="letterCount">♡</span></div>
+            <div class="folded-note-seal">H</div>
+            <p class="folded-note-teaser">A few words I wanted you to keep close...</p>
+            <button type="button" id="unfoldBirthdayLetter" class="unfold-letter-button">Unfold your letter <span>⌄</span></button>
+          </div>
+          <div class="letter-paper birthday-letter-paper" id="birthdayLetterPaper">
+            <div class="letter-top"><span>✧ A LETTER FOR YOU ✧</span><span class="letter-count">♡</span></div>
+            <div class="wax-seal">H</div>
+            <p class="letter-kicker">Darling Harshu,</p>
+            <p class="letter-text" id="letterText"></p>
+            <div class="letter-sign">with all my heart <span>♡</span></div>
+            <button type="button" id="foldBirthdayLetter" class="fold-letter-button">Fold the letter again ↶</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reasons-section" id="reasons"><div class="section-heading"><span class="eyebrow">A FEW LITTLE REMINDERS</span><h2>Why You're <em>Amazing</em></h2><p>Each one of these is so true</p></div>
+      <div class="reason-stage"><div class="reason-card" id="reasonCard"><div class="reason-sun">✺</div><span class="reason-number" id="reasonNumber">01 / 04</span><div class="reason-quote">“</div><p id="reasonText">You always make me smile</p><div class="reason-bottom">A THING I LOVE ABOUT YOU</div></div><button class="round-arrow" id="reasonPrev" aria-label="Previous reason">‹</button><button class="round-arrow" id="reasonNext" aria-label="Next reason">›</button></div><div class="reason-progress"><span id="reasonProgress"></span></div><p class="auto-label"><span class="pulse-dot"></span> auto playing</p>
+    </section>
+
+    <section class="section cherish-section" id="memories-we-cherish">
+      <div class="section-heading"><span class="eyebrow">LITTLE MOMENTS, FOREVER KEPT</span><h2>Memories <em>We Cherish</em></h2><p>Hover over a photograph to uncover a tiny love note</p><div class="ornament">✦ ─── ♡ ─── ✦</div></div>
+      <div class="cherish-grid memory-grid" id="memoryGrid" aria-label="Memories we cherish photo gallery"></div>
+      <p class="cherish-footnote">A few favourite frames from a story full of smiles <span>♡</span></p>
+    </section>
+
+    <section class="section memories-section heart-section" id="memories">
+      <div class="section-heading"><span class="eyebrow">PIECES OF HER STORY</span><h2>My Heart Holds <em>These Memories</em></h2><p>Every little picture has a place in this heart</p><div class="ornament">✦ ─── ♡ ─── ✦</div></div>
+      <div class="heart-memory-wrap">
+        <div class="heart-memory" id="heartMemory" aria-label="A heart mosaic made from Harshu's photographs"></div>
+        <p class="heart-caption">A heart full of moments, a lifetime of love <span>♡</span></p>
+      </div>
+    </section>
+
+    <section class="section our-memory-book-section" id="our-memory-book">
+      <div class="section-heading"><span class="eyebrow">A COLLECTION OF OUR FAVOURITE DAYS</span><h2>Our Memory <em>Book</em></h2><p>Every photograph keeps a little piece of our story</p><div class="ornament">✦ ─── ♡ ─── ✦</div></div>
+      <div class="flipbook-intro"><span class="book-kicker">A LITTLE BOOK, A LOT OF LOVE</span><p>Open the cover, turn the pages, and wander through the memories we've collected till today.</p></div>
+      <div class="flipbook-stage real-flipbook-stage" id="flipbookStage">
+        <div class="real-book-shell">
+          <div id="pageFlipBook" class="page-flip-book" aria-label="Our Memories interactive photo album">
+            <div class="album-page album-cover-page" data-density="hard">
+              <div class="album-cover-inner">
+                <span class="album-cover-flower">❀</span>
+                <span class="album-cover-kicker">A COLLECTION OF OUR DAYS</span>
+                <h3>Our<br><em>Memories</em></h3>
+                <span class="album-cover-divider">♡ ─────── ♡</span>
+                <p>all the little moments<br>we've collected till today</p>
+                <span class="album-cover-bottom">FOR HARSHU · WITH LOVE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="real-book-hint">TURN A PAGE FROM THE CORNER · DRAG OR CLICK</div>
+      </div>
+      <p class="flipbook-note">Drag a page corner, or click near the outer edge, to turn the pages.</p>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-heading"><span class="eyebrow">THE LITTLE THINGS THAT BECAME EVERYTHING</span><h2>Our <em>Timeline</em></h2><p>A few chapters in a story still being written</p><div class="ornament">✦ ─── ♡ ─── ✦</div></div>
+      <div class="timeline-intro"><span class="timeline-stamp">THE STORY SO FAR</span><p>Not a list of dates — a collection of little chapters, each one leaving a glow.</p></div>
+      <div class="timeline-journey">
+        <article class="journey-card journey-left"><div class="journey-photo"><img src="assets/photos/timeline/chapter 1.jpg" alt="Memory photograph"><span>01 · THE FIRST PAGE</span></div><div class="journey-copy"><span class="journey-date">CHAPTER ONE</span><h3>Where it all <em>began</em></h3><p>Every favourite story has a first hello. This is the page where the little things started becoming memories.</p><span class="journey-doodle">♡</span></div></article>
+        <article class="journey-card journey-right"><div class="journey-photo"><img src="assets/photos/timeline/chapter 2.jpg" alt="Timeline chapter two photograph"><span>02 · THE IN-BETWEEN</span></div><div class="journey-copy"><span class="journey-date">CHAPTER TWO</span><h3>Ordinary days, <em>golden moments</em></h3><p>The random conversations, silly laughs, unexpected plans and moments that became stories worth retelling.</p><span class="journey-doodle">✧</span></div></article>
+        <article class="journey-card journey-left"><div class="journey-photo"><img src="assets/photos/timeline/chapter 3.jpg" alt="Timeline chapter three photograph"><span>03 · THE KEEPERS</span></div><div class="journey-copy"><span class="journey-date">CHAPTER THREE</span><h3>Little things we <em>keep</em></h3><p>Some memories are loud; some are quiet. The ones that stay are the ones that make the heart feel full.</p><span class="journey-doodle">✦</span></div></article>
+        <article class="journey-card journey-right journey-future"><div class="journey-photo future-photo"><span class="future-star">✦</span><span>04 · STILL UNWRITTEN</span></div><div class="journey-copy"><span class="journey-date">THE NEXT CHAPTER</span><h3>To everything <em>still to come</em></h3><p>More places, more laughter, more photographs, more reasons to celebrate. The next page is waiting for us.</p><span class="journey-doodle">∞</span></div></article>
+      </div>
+      <div class="timeline-endnote"><span>✦</span> TO BE CONTINUED, ALWAYS <span>♡</span></div>
+    </section>
+
+    <section class="section secret-section" id="secret-letters">
+      <div class="section-heading"><span class="eyebrow">A LITTLE SOMETHING FOR EVERY MOOD</span><h2>Secret <em>Letters</em></h2><p>Open one whenever you need a tiny reminder</p></div>
+      <div class="secret-grid">
+        <button class="open-letter secret-letter" data-secret="Open when you need a smile" data-message=""><span class="letter-icon">🌷</span><b>When you need a smile</b><small>A little sunshine for your day</small><span class="open-link">Open this letter →</span></button>
+        <button class="open-letter secret-letter" data-secret="Open when you miss us" data-message=""><span class="letter-icon">💌</span><b>When you miss us</b><small>A hug in the form of words</small><span class="open-link">Open this letter →</span></button>
+        <button class="open-letter secret-letter" data-secret="Open when life feels heavy" data-message=""><span class="letter-icon">🌙</span><b>When life feels heavy</b><small>A gentle little reminder</small><span class="open-link">Open this letter →</span></button>
+        <button class="open-letter secret-letter" data-secret="Open when you need courage" data-message=""><span class="letter-icon">✨</span><b>When you need courage</b><small>A note to keep you going</small><span class="open-link">Open this letter →</span></button>
+      </div>
+    </section>
+
+    <section class="section voice-section" id="voice-notes">
+      <div class="voice-disc"><div class="disc-inner">♫</div><span class="disc-label">VOICES FULL OF LOVE</span></div>
+      <div class="voice-content"><span class="eyebrow">A LITTLE MESSAGE FROM YOUR PEOPLE</span><h2>Voice Notes <em>from Friends</em></h2><p>Little pieces of their voices, saved here for you to replay whenever you miss them.</p></div>
+      <div class="friend-grid" id="voiceNoteGrid" aria-label="Voice notes from friends"></div>
+    </section>
+
+    <section class="section letters-section" id="friends-letters"><div class="section-heading"><span class="eyebrow">WORDS FROM THE PEOPLE WHO LOVE YOU</span><h2>Letters <em>from Friends</em></h2><p>Little birthday wishes, written with love by your favourite people.</p></div><div class="open-letters" id="friendLetters"></div></section>
+
+    <section class="closing-section section"><div class="closing-stars">✦　✧　✦</div><div class="closing-flower">❀</div><p class="script-line">Here's to another year of</p><h2>making <em>memories.</em></h2><p class="closing-copy">If this page made you smile even once, then it already did what it was meant to do.<br>Happy Birthday!</p><div class="closing-sign">with love <span>♥</span></div><button class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ &nbsp; BACK TO THE TOP</button></section>
+  </main>
+  <footer><span>Made with love ♡</span><span>for Harshu · a little birthday universe</span></footer>
+  <div class="modal" id="letterModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-card"><button class="modal-close" data-close aria-label="Close">×</button><div class="modal-icon" id="modalIcon">🌙</div><span class="eyebrow">OPEN WHEN YOU NEED THESE WORDS</span><h3 id="modalTitle">Moon</h3><p id="modalBody"></p><span class="modal-heart">♡</span></div></div>
+  <div class="memory-modal" id="memoryModal" aria-hidden="true"><button class="memory-modal-close" id="memoryModalClose" aria-label="Close memory">×</button><img id="memoryModalImage" src="assets/photos/solo/20260904_182406.jpg" alt="Selected memory"><div><span class="eyebrow">A PAGE FROM THE MEMORY BOOK</span><h3 id="memoryModalTitle"></h3><p id="memoryModalCaption"></p></div></div>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="personal-content.js"></script>
+  <script src="friends-content.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script src="script.js"></script>
+</body></html>
