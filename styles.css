@@ -1066,3 +1066,133 @@ header,.site-header,.nav-bar{position:relative;z-index:2}
 }
 /* Harini's portrait: position the crop toward the top so her face stays visible. */
 .friend-letter-photo{height:210px!important;object-fit:cover!important;object-position:center 18%!important}
+
+/* Friends' letter modal: keep long letters fully readable and scrollable. */
+#letterModal.modal.open{
+  overflow-y:auto!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  padding:clamp(12px,3vh,28px) 14px!important;
+  overscroll-behavior:contain;
+}
+#letterModal .modal-card{
+  width:min(620px,100%)!important;
+  max-height:calc(100dvh - 36px)!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  text-align:left!important;
+  padding:56px clamp(22px,5vw,48px) 34px!important;
+  margin:auto 0!important;
+}
+#letterModal .modal-card .modal-icon,
+#letterModal .modal-card .eyebrow,
+#letterModal .modal-card h3,
+#letterModal .modal-card .modal-heart{text-align:center!important;display:block}
+#letterModal .modal-card p#modalBody{
+  white-space:pre-wrap!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+  max-height:none!important;
+  overflow:visible!important;
+  text-align:left!important;
+  line-height:1.85!important;
+  margin:18px 0 24px!important;
+}
+#letterModal .modal-close{
+  position:sticky!important;
+  float:right!important;
+  top:0!important;
+  margin-top:-38px!important;
+  margin-right:-12px!important;
+  z-index:3!important;
+  background:#f1dce8!important;
+  width:34px;height:34px;border-radius:50%;
+}
+@media(max-width:600px){
+  #letterModal.modal.open{padding:10px!important}
+  #letterModal .modal-card{max-height:calc(100dvh - 20px)!important;padding:52px 20px 26px!important}
+  #letterModal .modal-card p#modalBody{font-size:17px!important;line-height:1.75!important}
+}
+
+/* Final friends-letter layout: fixed-height modal with a dedicated scrollable message pane. */
+#letterModal.modal.open{
+  position:fixed!important;
+  inset:0!important;
+  width:100%!important;
+  height:100vh!important;
+  height:100dvh!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  overflow:hidden!important;
+  padding:12px!important;
+  box-sizing:border-box!important;
+}
+#letterModal .modal-card{
+  position:relative!important;
+  display:flex!important;
+  flex-direction:column!important;
+  width:min(620px,100%)!important;
+  height:min(86vh,820px)!important;
+  height:min(86dvh,820px)!important;
+  max-height:calc(100dvh - 24px)!important;
+  min-height:0!important;
+  overflow:hidden!important;
+  box-sizing:border-box!important;
+  padding:54px clamp(20px,5vw,46px) 26px!important;
+  margin:0!important;
+  text-align:left!important;
+}
+#letterModal .modal-card .modal-icon,
+#letterModal .modal-card .eyebrow,
+#letterModal .modal-card h3,
+#letterModal .modal-card .modal-heart{
+  flex:0 0 auto!important;
+  text-align:center!important;
+}
+#letterModal .modal-card p#modalBody{
+  display:block!important;
+  flex:1 1 auto!important;
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow-y:scroll!important;
+  overflow-x:hidden!important;
+  -webkit-overflow-scrolling:touch!important;
+  overscroll-behavior-y:contain!important;
+  touch-action:pan-y!important;
+  white-space:pre-wrap!important;
+  overflow-wrap:anywhere!important;
+  text-align:left!important;
+  line-height:1.8!important;
+  margin:12px 0 14px!important;
+  padding:4px 12px 22px 2px!important;
+  scrollbar-width:thin!important;
+  scrollbar-color:#b87991 #ead4d4!important;
+}
+#letterModal .modal-card p#modalBody::-webkit-scrollbar{width:9px!important}
+#letterModal .modal-card p#modalBody::-webkit-scrollbar-track{background:#ead4d4!important;border-radius:10px!important}
+#letterModal .modal-card p#modalBody::-webkit-scrollbar-thumb{background:#b87991!important;border-radius:10px!important;border:2px solid #ead4d4!important}
+#letterModal .modal-close{
+  position:absolute!important;
+  top:10px!important;
+  right:12px!important;
+  z-index:5!important;
+  float:none!important;
+  margin:0!important;
+  width:36px!important;
+  height:36px!important;
+  border-radius:50%!important;
+  background:#f1dce8!important;
+}
+@media(max-width:600px){
+  #letterModal.modal.open{padding:8px!important}
+  #letterModal .modal-card{
+    width:100%!important;
+    height:90dvh!important;
+    max-height:calc(100dvh - 16px)!important;
+    padding:52px 16px 20px!important;
+  }
+  #letterModal .modal-card p#modalBody{font-size:16px!important;line-height:1.75!important;padding-right:8px!important}
+}
